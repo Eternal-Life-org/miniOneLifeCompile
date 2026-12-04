@@ -14,7 +14,7 @@ cd "$(dirname "${0}")/.."
 cd OneLife/server
 ./configure $PLATFORM
 
-make
+make OPTIMIZE_FLAG=-O2
 
 cd ../..
 
